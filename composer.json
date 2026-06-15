@@ -1,0 +1,10 @@
+{
+	"name": "darfio/pigu-import-xml",
+	"type": "library",
+	"require": {},
+    "autoload": {
+        "psr-4": {
+            "Darfio\\PiguImportXml\\": "src"
+        }
+    }
+}
